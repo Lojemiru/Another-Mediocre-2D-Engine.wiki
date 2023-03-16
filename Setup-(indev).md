@@ -1,0 +1,9 @@
+This is a somewhat rudimentary workflow designed to expedite the simultaneous development of this engine and a few other games at the same time. This will ideally eventually become a workflow where AM2E is just an included library with your GameContent/bootstrapper package, but for now it will remain as follows.
+
+- Step 1: Clone AM2E to your local machine.
+- Step 2: Install dependent software.
+    - You will need to put a copy of Aseprite in the `Aseprite` folder. On Linux, you should add a symlink to your Aseprite binary titled "Aseprite.exe"; on Windows, you can just copy the whole program bundle into here.
+    - You will need to put a copy of the AM2E [TexturePacker](https://github.com/Lojemiru/TexturePacker/releases/latest) in the `Sprites and Metadata/Texturepacker` folder. A straight copy of either the Windows or Linux binary works fine here for the appropriate operating system.
+    - Optionally, you may install a copy of [GameChanger](https://github.com/Lojemiru/GameChanger/releases/latest) to the `Asset Porting/GameChanger` folder as with TexturePacker, but this is only required if you need to convert GMS2 assets to AM2E and want to utilize the included scripts.
+- Step 3: Clone your game content repository into the GameContent directory. I'll eventually have documentation about how the files should be organized when this engine is intended for wider use. For now, I'm just assuming you're working with me and have a game to clone into the directory :)
+- Step 4: Run the TexturePacker once if you're cloning a game with existing sprite assets. This can be found under `Sprites and Metadata/rebuildTexturepages.sh`, and can be run with your Bash environment of choice. Git Bash is good on Windows; anything else should have a built-in runtime that suffices.
