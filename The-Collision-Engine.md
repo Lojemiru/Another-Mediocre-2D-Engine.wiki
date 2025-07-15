@@ -25,7 +25,7 @@ AM2E accomplishes precise detection with a "collision substep" event that is run
 This is also accomplished with the collision substep. The programmer must define the actual contents of the collision substep, using `Collider.CheckAndRun<>()` calls to run the actual collision event checks. This custom definition also allows for custom code to be run during or after each substep.
 
 # 4) Collision events are run based on Interface/Class inheritance.
-This is the IO part of the LOIC. The programmer may define "collision interfaces" (children of ICollider) that are then applied to various classes like "tags" to tell the collision engine what they are.
+This is the OI part of the LOIC. The programmer may define "collision interfaces" (children of ICollider) that are then applied to various classes like "tags" to tell the collision engine what they are.
 
 For example, your game will likely have an ISolid interface. Any class you want to be treated as solid ground, walls, and ceilings will implement ISolid; this enables LOIC collision checks for ISolid to fire when overlapping with that class' hitbox(es).
 
