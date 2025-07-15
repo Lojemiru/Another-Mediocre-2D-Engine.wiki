@@ -120,5 +120,5 @@ public class MyActor : Actor, ISolid
 
 With this configuration, only the CircleHitbox will be used when this Collider looks for collisions with IPlayer. Note that we had to tell the RectangleHitbox to not target anything - much like with bindings, by default all Hitboxes within a Collider will look for all interfaces added via `Collider.Add()` and checked in the `Collider.OnSubstep`.
 
-6) The programmer decides when a given Collider will move and/or search for collisions.
+# 6) The programmer decides when a given Collider will move and/or search for collisions.
 As demonstrated in the previous (mostly complete) example, you must manually call `Collider.MoveAndCollide(float velocityX, float velocityY)` to move and run collision events. This is fine for most purposes, but sometimes you may want to run an additional check (such as to gather more information in a collision event). You can call a variety of Collider methods for this purpose, or you may run individual shape checks through the LOIC itself.
